@@ -1,0 +1,9 @@
+algorithm,complexity,found,case,index,time
+Linear Search,O(n),True,Average Case,304,0.0
+Binary Search,O(log n),True,Average Case,304,0.0
+Jump Search,O(√n),True,Average Case,304,0.0
+Interpolation Search,O(log log n) (avg),True,Average Case,304,0.0
+Exponential Search,O(log n),True,Average Case,304,0.0
+Ternary Search,O(log₃ n),True,Average Case,304,0.0
+Fibonacci Search,O(log n),True,Average Case,304,0.0
+Hash Search,O(1) average,True,Average Case,304,0.0

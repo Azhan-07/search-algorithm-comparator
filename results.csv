@@ -1,0 +1,9 @@
+algorithm,complexity,case,found,index,time
+Linear Search,O(n),Average,True,3977,0.0008693780000021433
+Binary Search,O(log n),Average,True,3977,0.00014842250000128842
+Jump Search,O(√n),Average,True,3977,0.00048686750000342726
+Interpolation Search,O(log log n),Average,True,3977,0.00012554550000004383
+Exponential Search,O(log n),Average,True,3977,0.0004976459999988947
+Ternary Search,O(log₃ n),Average,True,3977,0.00013042550000136544
+Fibonacci Search,O(log n),Average,True,3977,0.00014074549999804731
+Hash Search,O(1),Average,True,3977,7.569999979750719e-07
